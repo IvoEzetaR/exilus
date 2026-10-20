@@ -22,9 +22,12 @@ const itemFade = {
   show: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASE_OUT_EXPO } },
 };
 
+// La opacidad no se ve (la línea sube dentro de un overflow-hidden), pero hace
+// que la red de seguridad de globals.css ([style*="opacity:0"]) cubra el H1 si
+// el JS no carga. Solo con transform, el H1 quedaba escondido sin JS.
 const lineReveal = {
-  hidden: { y: "125%" },
-  show: { y: 0, transition: { duration: 0.75, ease: EASE_OUT_EXPO } },
+  hidden: { y: "125%", opacity: 0 },
+  show: { y: 0, opacity: 1, transition: { duration: 0.75, ease: EASE_OUT_EXPO } },
 };
 
 const credentialSlide = {

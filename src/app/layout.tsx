@@ -5,6 +5,7 @@ import "./globals.css";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import CandidateFloatButton from "@/components/ui/CandidateFloatButton";
 import TopBar from "@/components/layout/TopBar";
+import HydrationFlag from "@/components/layout/HydrationFlag";
 import { CLIENT } from "@/lib/client-data";
 
 const GA_MEASUREMENT_ID = "G-6B167Z5VEY";
@@ -226,6 +227,11 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans bg-cream text-warm-text antialiased">
+        {/* Sin JS, los reveals de framer-motion (SSR con opacity:0) se muestran igual. */}
+        <noscript>
+          <style>{`[style*="opacity:0"]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
+        <HydrationFlag />
         <TopBar />
         {children}
         <CandidateFloatButton />

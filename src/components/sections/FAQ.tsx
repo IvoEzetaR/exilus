@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { fadeInUp, accordionContent, accordionChevron, VIEWPORT_ONCE } from "@/lib/design-system";
 import { trackEvent } from "@/lib/analytics";
+import { CLIENT } from "@/lib/client-data";
 
 // Preguntas del brief (sección 12) — solo datos confirmados
 const faqs = [
@@ -198,7 +199,7 @@ export default function FAQ() {
         >
           ¿Tienes otra pregunta?{" "}
           <a
-            href="https://wa.me/51972652353"
+            href={CLIENT.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackEvent("whatsapp_click", { location: "faq" })}

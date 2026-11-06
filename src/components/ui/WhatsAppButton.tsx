@@ -3,6 +3,8 @@
 import { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { trackEvent } from "@/lib/analytics";
+import { usePathname } from "next/navigation";
+import { waLinkDeRuta } from "@/lib/client-data";
 
 // ─── SVG oficial de WhatsApp ───────────────────────────────────────────────
 // Logo oficial: círculo verde con el ícono característico de bocadillo/teléfono.
@@ -138,12 +140,11 @@ function Bubble({
 }
 
 // ─── Componente principal ──────────────────────────────────────────────────
-export default function WhatsAppButton({
-  phoneNumber,
-}: {
+export default function WhatsAppButton(_props: {
+  /** Se mantiene por compatibilidad; el link sale de waLinkDeRuta(). */
   phoneNumber: string;
 }) {
-  const cleanNumber = phoneNumber.replace(/\D/g, "");
+  const waHref = waLinkDeRuta(usePathname());
   const reduced = useReducedMotion() ?? false;
 
   // Burbuja: aparece al montar (1s delay), se puede ocultar al hacer click fuera,
@@ -192,7 +193,7 @@ export default function WhatsAppButton({
 
       {/* Botón principal */}
       <motion.a
-        href={`https://wa.me/${cleanNumber}`}
+        href={waHref}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Contactar por WhatsApp — Agenda Tu Consulta Hoy"

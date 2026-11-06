@@ -41,7 +41,7 @@ import {
   accordionChevron,
   VIEWPORT_ONCE,
 } from "@/lib/design-system";
-import { CLIENT } from "@/lib/client-data";
+import { CLIENT, waLink } from "@/lib/client-data";
 import { trackEvent } from "@/lib/analytics";
 import type { ServiceData, SubService } from "@/lib/services-data";
 import { getOtherServices } from "@/lib/services-data";
@@ -676,7 +676,7 @@ export default function ServiceContent({ service }: { service: ServiceData }) {
               Agenda tu evaluación
             </motion.a>
             <motion.a
-              href={CLIENT.whatsapp}
+              href={waLink(service.slug)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackEvent("whatsapp_click", { location: "service_content" })}

@@ -1162,7 +1162,7 @@ export const BLOG_POSTS: BlogPost[] = [
         callout: {
           type: "cta",
           title: "Haz estas preguntas en tu evaluación",
-          text: "Si estás en Trujillo o en el norte del Perú, puedes hacerle estas mismas preguntas al Dr. Augusto Salazar en tu evaluación en la Clínica SANNA Sánchez Ferrer. [Agenda tu evaluación](/contacto) o escríbenos por [WhatsApp](https://wa.me/51972652353). La consulta sirve para resolver tus dudas sobre tu caso y no te obliga a operarte.",
+          text: "Si estás en Trujillo o en el norte del Perú, puedes hacerle estas mismas preguntas al Dr. Augusto Salazar en tu evaluación en la Clínica SANNA Sánchez Ferrer. [Agenda tu evaluación](/contacto) o escríbenos por [WhatsApp](https://wa.me/51972652353?text=Hola%20Dr.%20Salazar%2C%20quiero%20agendar%20una%20consulta%20%28vi%20su%20web%29). La consulta sirve para resolver tus dudas sobre tu caso y no te obliga a operarte.",
         },
       },
     ],

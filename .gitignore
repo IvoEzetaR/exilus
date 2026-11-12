@@ -9,3 +9,8 @@ next-env.d.ts
 
 .vercel
 _screenshots/
+
+# Cloudflare (OpenNext / wrangler)
+/.open-next
+/.wrangler
+.dev.vars*

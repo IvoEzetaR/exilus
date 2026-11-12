@@ -12,6 +12,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // 13-nov-2026 (Cloudflare): www va al dominio sin www con 308, igual que hacía Vercel.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.exilus.pe" }],
+        destination: "https://exilus.pe/:path*",
+        permanent: true,
+      },
       // /servicios ya no es una página: redirige a la sección del home
       {
         source: "/servicios",

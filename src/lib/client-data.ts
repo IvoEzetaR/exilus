@@ -35,7 +35,7 @@ export const CLIENT = {
   phone: "+51 961 430 480",
   whatsapp: waLink(),
   email: "draugustosalazar@gmail.com",
-  address: "Calle Los Laureles 436, Of. 403, Urb. California — Clínica Sanna Sánchez Ferrer, Trujillo",
+  address: "Calle Las Hortensias 455, Of. 205, Urb. California — Clínica Sanna Sánchez Ferrer, Trujillo",
   city: "Trujillo, Perú",
   booking: "https://link.zolutium.com/widget/booking/FXaMnbH4YeUBA4p1iZ1n",
   social: {

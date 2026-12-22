@@ -150,7 +150,7 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 flex-shrink-0" aria-hidden="true" />
                 <span>
-                  Calle Los Laureles 436, Of. 403<br />
+                  Calle Las Hortensias 455, Of. 205<br />
                   Urb. California<br />
                   Clínica Sanna Sánchez Ferrer<br />
                   Trujillo, Perú

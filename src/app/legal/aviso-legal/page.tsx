@@ -39,7 +39,7 @@ export default function AvisoLegalPage() {
           </p>
           <ul>
             <li>
-              <strong>Consultorio:</strong> Calle Los Laureles 436, Of. 403,
+              <strong>Consultorio:</strong> Calle Las Hortensias 455, Of. 205,
               Urb. California — Clínica Sanna Sánchez Ferrer, Trujillo, La
               Libertad, Perú.
             </li>

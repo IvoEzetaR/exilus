@@ -45,7 +45,7 @@ export default function PrivacidadPage() {
               {CLIENT.doctor}.
             </li>
             <li>
-              <strong>Dirección:</strong> Calle Los Laureles 436, Of. 403, Urb.
+              <strong>Dirección:</strong> Calle Las Hortensias 455, Of. 205, Urb.
               California — Clínica Sanna Sánchez Ferrer, Trujillo, La Libertad,
               Perú.
             </li>

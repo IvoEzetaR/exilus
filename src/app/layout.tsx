@@ -90,16 +90,16 @@ const medicalSchema = {
       email: CLIENT.email,
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Calle Los Laureles 436, Of. 403, Urb. California",
+        streetAddress: "Calle Las Hortensias 455, Of. 205, Urb. California",
         addressLocality: "Trujillo",
         addressRegion: "La Libertad",
         addressCountry: "PE",
-        postalCode: "13001",
+        postalCode: "13009",
       },
       geo: {
         "@type": "GeoCoordinates",
-        latitude: "-8.1116",
-        longitude: "-79.0287",
+        latitude: "-8.129908",
+        longitude: "-79.0404835",
       },
       // Horarios reales tomados de la tarjeta de contacto (src/app/contacto/ContactForm.tsx):
       // "Lun - Vie: 9:00am - 7:00pm" · "Sábados: 9:00am - 1:00pm"

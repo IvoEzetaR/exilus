@@ -4,7 +4,7 @@
 /* WhatsApp: todo mensaje que sale de la web termina en "(vi su web)" para
    contar en el chat qué consultas trae la web (reporte SEO mensual, Ivo
    06-nov-2026). En /servicios/[slug] se suma el servicio, como en HPF. */
-const WA_NUMERO = "51972652353";
+const WA_NUMERO = "51961430480";
 const WA_SALUDO = "Hola Dr. Salazar, quiero agendar una consulta";
 const WA_MOTIVO_POR_SERVICIO: Readonly<Record<string, string>> = {
   "cirugia-bariatrica": "sobre cirugía bariátrica",
@@ -32,7 +32,7 @@ export const CLIENT = {
   fullName: "Exilus — Cirugía Bariátrica",
   doctor: "Dr. Víctor Augusto Salazar Tantaleán",
   doctorRole: "Cirujano Bariatra y Laparoscopista · Director Médico",
-  phone: "+51 972 652 353",
+  phone: "+51 961 430 480",
   whatsapp: waLink(),
   email: "draugustosalazar@gmail.com",
   address: "Calle Los Laureles 436, Of. 403, Urb. California — Clínica Sanna Sánchez Ferrer, Trujillo",

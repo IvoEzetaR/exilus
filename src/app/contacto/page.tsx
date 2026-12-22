@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contacto — Exilus Cirugía Bariátrica",
     description:
-      "Agenda tu consulta. Clínica Sanna Sánchez Ferrer, Trujillo. +51 972 652 353.",
+      "Agenda tu consulta. Clínica Sanna Sánchez Ferrer, Trujillo. +51 961 430 480.",
   },
 };
 
@@ -21,7 +21,7 @@ export default function ContactoPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"MedicalClinic","name":"Exilus Cirugía Bariátrica","address":{"@type":"PostalAddress","streetAddress":"Calle Los Laureles 436, Of. 403, Urb. California — Clínica Sanna Sánchez Ferrer","addressLocality":"Trujillo","addressCountry":"PE"},"telephone":"+51 972 652 353","openingHours":["Mo-Fr 09:00-19:00","Sa 09:00-13:00"],"url":"https://exilus.pe"}) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"MedicalClinic","name":"Exilus Cirugía Bariátrica","address":{"@type":"PostalAddress","streetAddress":"Calle Los Laureles 436, Of. 403, Urb. California — Clínica Sanna Sánchez Ferrer","addressLocality":"Trujillo","addressCountry":"PE"},"telephone":"+51 961 430 480","openingHours":["Mo-Fr 09:00-19:00","Sa 09:00-13:00"],"url":"https://exilus.pe"}) }}
       />
       <Navbar />
       <main>
